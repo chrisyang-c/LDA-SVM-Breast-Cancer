@@ -1,0 +1,48 @@
+乳癌良性與惡性分類
+陽性：M；陰性：B
+資料： 569 筆， 30 個數值特徵
+缺失值： 0 ；完全重複列： 0 
+ Class Full Train Test  Percent
+     B  357   285   72 62.74165
+     M  212   169   43 37.25835
+保留主成分： 5 ；累積解釋比例： 0.8453964 
+
+獨立測試結果
+     Method TN FP FN TP Accuracy Sensitivity Specificity Precision      F1
+        LDA 72  0  2 41  0.98261     0.95349     1.00000   1.00000 0.97619
+        QDA 71  1  1 42  0.98261     0.97674     0.98611   0.97674 0.97674
+ SVM_Linear 71  1  1 42  0.98261     0.97674     0.98611   0.97674 0.97674
+    SVM_RBF 72  0  2 41  0.98261     0.95349     1.00000   1.00000 0.97619
+ BalancedAccuracy
+          0.97674
+          0.98143
+          0.98143
+          0.97674
+
+ LDA （列為實際，欄為預測）
+      Predicted
+Actual  B  M
+     B 72  0
+     M  2 41
+
+ QDA （列為實際，欄為預測）
+      Predicted
+Actual  B  M
+     B 71  1
+     M  1 42
+
+ SVM_Linear （列為實際，欄為預測）
+      Predicted
+Actual  B  M
+     B 71  1
+     M  1 42
+
+ SVM_RBF （列為實際，欄為預測）
+      Predicted
+Actual  B  M
+     B 72  0
+     M  2 41
+
+切分、前處理與混淆矩陣檢查通過。
+SVM 固定參數：linear C=1；RBF C=1、gamma=0.2；未以測試資料調參。
+輸出： results/
