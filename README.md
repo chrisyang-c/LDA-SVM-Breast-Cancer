@@ -12,7 +12,7 @@
 | `01_analysis_LDA_QDA_SVM.R` | 主程式：資料檢查、分層切分、訓練集內前處理與 PCA、四個模型、指標與圖 |
 | `00_install_packages.R` | 安裝 `MASS`、`e1071` |
 | `data/HW01_Breast_Cancer_Data.csv` | 課程提供的 WDBC 資料（569 筆、30 個特徵） |
-| `results/` | 三張圖、模型指標、混淆矩陣、PCA 與前處理紀錄、完整文字輸出 |
+| `results/` | 三張圖、四個模型的指標與混淆矩陣（`model_metrics.csv`）、訓練／測試切分（`data_split.csv`）、完整文字輸出（`analysis_report.txt`，含 PCA 解釋比例與各模型混淆矩陣） |
 
 ## 執行
 
